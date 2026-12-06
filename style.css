@@ -1,0 +1,36 @@
+/* Minded site – same calm look as the app (Weiss EQ1-inspired). No web fonts, no scripts, no trackers. */
+:root {
+  --ink: #1f1f1f;
+  --ink-3: #4a4742;
+  --muted: #6b6762;
+  --line: #d9d5d0;
+  --base: #efedea;
+  --bar: #f7f6f4;
+  --red: #d50000;
+  --charcoal: #2b2b2b;
+  --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--base); }
+body { margin: 0; font-family: var(--sans); color: var(--ink); line-height: 1.6; font-size: 16px; }
+header { background: var(--bar); border-bottom: 1px solid var(--line); }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+header .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+.logo { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--charcoal); position: relative; }
+.logo::after { content: ""; position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--red); top: 4px; right: 4px; }
+.name { font-size: 20px; font-weight: 600; letter-spacing: 0.02em; color: var(--ink); text-decoration: none; }
+nav { margin-left: auto; display: flex; gap: 20px; font-size: 14px; }
+nav a { color: var(--ink-3); text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: var(--ink); text-decoration: underline; }
+main { padding: 48px 0 64px; }
+h1 { font-size: 34px; font-weight: 500; margin: 0 0 8px; letter-spacing: 0.01em; }
+h2 { font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.lead { font-size: 19px; color: var(--ink-3); margin: 0 0 32px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 20px 24px; margin: 16px 0; }
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+a { color: var(--ink); }
+.muted { color: var(--muted); font-size: 14px; }
+footer { border-top: 1px solid var(--line); background: var(--bar); }
+footer .wrap { padding: 20px 24px; font-size: 13px; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; }
+footer a { color: var(--muted); }
